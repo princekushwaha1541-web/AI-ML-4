@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShopNest - Online Store</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Verdana, Arial, sans-serif; background: #eef3f1; color: #1d2b28; }
+  a { text-decoration: none; color: inherit; }
+
+  /* Header */
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding: 14px 24px; background: #0f4c43; color: white; }
+  .logo { font-size: 26px; font-weight: bold; }
+  .search { flex: 1; display: flex; min-width: 220px; }
+  .search input { flex: 1; min-width: 0; padding: 10px; border: 0; border-radius: 6px 0 0 6px; }
+  .search button { padding: 10px 16px; border: 0; border-radius: 0 6px 6px 0; background: #ff7a59; cursor: pointer; }
+
+  /* Menu */
+  nav { display: flex; flex-wrap: wrap; gap: 24px; padding: 10px 24px; background: #17695d; color: white; font-size: 14px; }
+  nav a:hover { text-decoration: underline; }
+
+  /* Banner */
+  .banner { padding: 56px 24px; background: #ffd9ce; text-align: center; }
+  .banner h1 { font-size: 32px; margin-bottom: 10px; }
+  .banner a { display: inline-block; margin-top: 18px; padding: 12px 22px; border-radius: 6px; background: #0f4c43; color: white; }
+
+  /* Products */
+  h2 { padding: 28px 24px 0; }
+  .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; padding: 18px 24px 32px; }
+  .card { background: white; border-radius: 10px; padding: 18px; text-align: center; }
+  .card .pic { font-size: 72px; padding: 16px 0; }
+  .card h3 { font-size: 16px; }
+  .price { margin: 8px 0; font-weight: bold; font-size: 18px; }
+  .card button { width: 100%; padding: 10px; border: 0; border-radius: 6px; background: #ff7a59; cursor: pointer; }
+  .card button:hover { background: #ff9477; }
+
+  footer { background: #0f4c43; color: white; text-align: center; padding: 22px; font-size: 13px; }
+</style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">ShopNest</div>
+    <form class="search">
+      <input type="text" placeholder="Search for products" aria-label="Search">
+      <button type="button">Search</button>
+    </form>
+    <a href="#">Sign in</a>
+    <a href="#">Cart (0)</a>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#products">Electronics</a>
+    <a href="#products">Fashion</a>
+    <a href="#products">Books</a>
+    <a href="#products">Kitchen</a>
+  </nav>
+
+  <section class="banner">
+    <h1>New Year Sale</h1>
+    <p>Up to 40% off on selected items</p>
+    <a href="#products">Shop the sale</a>
+  </section>
+
+  <h2 id="products">Top products</h2>
+  <main class="products">
+    <div class="card"><div class="pic">🎧</div><h3>Headphones</h3><p class="price">₹1,499</p><button>Add to cart</button></div>
+    <div class="card"><div class="pic">⌚</div><h3>Smart Watch</h3><p class="price">₹2,299</p><button>Add to cart</button></div>
+    <div class="card"><div class="pic">👟</div><h3>Running Shoes</h3><p class="price">₹1,899</p><button>Add to cart</button></div>
+    <div class="card"><div class="pic">🎒</div><h3>Backpack</h3><p class="price">₹899</p><button>Add to cart</button></div>
+    <div class="card"><div class="pic">📚</div><h3>Book Set</h3><p class="price">₹649</p><button>Add to cart</button></div>
+    <div class="card"><div class="pic">☕</div><h3>Coffee Mug</h3><p class="price">₹299</p><button>Add to cart</button></div>
+  </main>
+
+  <footer>© 2027 ShopNest. A college project by Prince Kushwaha.</footer>
+
+</body>
+</html>
