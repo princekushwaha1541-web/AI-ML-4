@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Product Grid</title>
+<style>
+ body {
+ font-family: Arial, sans-serif;
+ background-color: #f4f4f4;
+ margin: 0;
+ padding: 15px;
+ }
+ h1 {
+ text-align: center;
+ font-size: 22px;
+ }
+ .grid {
+ display: grid;
+ grid-template-columns: repeat(4, 1fr);
+ gap: 15px;
+ }
+ .card {
+ background-color: white;
+ padding: 15px;
+ text-align: center;
+ border-radius: 8px;
+ box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+ }
+ .img {
+ height: 100px;
+ background-color: #dfe6ee;
+ line-height: 100px;
+ color: #667;
+ margin-bottom: 10px;
+ }
+ .card h3 { margin: 5px 0; font-size: 16px; }
+ .card p { margin: 4px 0; font-size: 12px; color: #666; }
+ .price { font-weight: bold; color: #222; }
+ @media (max-width: 1024px) {
+ .grid { grid-template-columns: repeat(2, 1fr); }
+ }
+ @media (max-width: 600px) {
+ .grid { grid-template-columns: 1fr; }
+ }
+</style>
+</head>
+<body>
+ <h1>Responsive Product Grid</h1>
+ <div class="grid">
+ <div class="card">
+ <div class="img">Product 1</div>
+ <h3>Product 1</h3>
+ <p>High-quality item with great features.</p>
+ <p class="price">&#8377;499</p>
+ </div>
+ <div class="card">
+ <div class="img">Product 2</div>
+ <h3>Product 2</h3>
+ <p>Durable and stylish for daily use.</p>
+ <p class="price">&#8377;799</p>
+ </div>
+ <div class="card">
+ <div class="img">Product 3</div>
+ <h3>Product 3</h3>
+ <p>Lightweight and comfortable.</p>
+ <p class="price">&#8377;1,299</p>
+ </div>
+ <div class="card">
+ <div class="img">Product 4</div>
+ <h3>Product 4</h3>
+ <p>Trendy design with premium quality.</p>
+ <p class="price">&#8377;999</p>
+ </div>
+ </div>
+<h3 style="text-align: center;">
+ <b>Prince Kushwaha </b><br>
+ <b>2026B15310132</b>
+ <b>AIML-4</b>
+</h3>
+</body>
+</html>
